@@ -1,0 +1,34 @@
+[
+  {
+    "id": 1,
+    "name": "Oyun Laptopu G870",
+    "description": "Yüksek performanslı oyun bilgisayarı.",
+    "category": "laptop",
+    "inStock": true,
+    "price": "28.500 TL"
+  },
+  {
+    "id": 2,
+    "name": "Rampage Oyuncu Kulaklığı",
+    "description": "7.1 Surround ses deneyimi.",
+    "category": "ekipman",
+    "inStock": true,
+    "price": "1.200 TL"
+  },
+  {
+    "id": 3,
+    "name": "Akıllı Telefon S24",
+    "description": "Yapay zeka destekli amiral gemisi.",
+    "category": "telefon",
+    "inStock": false,
+    "price": "45.000 TL"
+  },
+  {
+    "id": 4,
+    "name": "İş Bilgisayarı",
+    "description": "Ofis kullanımları için ideal taşınabilir.",
+    "category": "laptop",
+    "inStock": true,
+    "price": "18.000 TL"
+  }
+]
